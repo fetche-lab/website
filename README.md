@@ -35,4 +35,7 @@ python3 -m http.server -d public 8000
 
 ## Publishing
 
-`public/` is plain HTML and CSS. Copy it to any static host: GitHub Pages, Codeberg Pages, Netlify, or any web server.
+On GitHub, `.github/workflows/pages.yml` rebuilds and publishes the site on every push to `main`
+(one-time setup: repo Settings → Pages → Source: **GitHub Actions**).
+
+`public/` is plain HTML and CSS, so it can also be copied to any other static host or web server.
