@@ -14,7 +14,7 @@ AI does not replace careful analysis, but it changes how fast good analysis can 
 
 ## What we did
 
-<span class="todo">TODO (Felix): describe the AI project(s): e.g. AI assistants over GeneNetwork data, AI-supported interpretation of eQTL hotspots, linked-data querying.</span>
+<span class="todo">TODO (Team): describe the AI project(s): e.g. AI assistants over GeneNetwork data, AI-supported interpretation of eQTL hotspots, linked-data querying.</span>
 
 ## Our principles
 

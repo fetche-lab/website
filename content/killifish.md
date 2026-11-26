@@ -7,7 +7,7 @@ The turquoise killifish (*Nothobranchius furzeri*) lives in seasonal pools in so
 
 ## What we did
 
-<span class="todo">TODO (Felix): describe the project: populations or strains, traits (e.g. lifespan, ageing markers), data types, main outcome.</span>
+<span class="todo">TODO (Team): describe the project: populations or strains, traits (e.g. lifespan, ageing markers), data types, main outcome.</span>
 
 - Organising genotype and phenotype data across populations
 - Genetic mapping of lifespan- and ageing-related traits

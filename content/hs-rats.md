@@ -14,7 +14,7 @@ Through [GeneNetwork](https://genenetwork.org), we map **expression QTL (eQTL)**
 - Detection and characterisation of *trans*-eQTL hotspots
 - Interpreting hotspots with pathway databases and AI-assisted literature review
 
-<span class="todo">TODO (Felix): add one or two key findings or numbers once they can be shared.</span>
+<span class="todo">TODO (Team): add one or two key findings or numbers once they can be shared.</span>
 
 ## Why it matters to clients
 

@@ -7,7 +7,7 @@ A single reference genome misses much of the variation within a species. A **pan
 
 ## What we did
 
-<span class="todo">TODO (Felix): two or three sentences on the actual project: species, number of genomes, what the pangenome was used for.</span>
+<span class="todo">TODO (Team): two or three sentences on the actual project: species, number of genomes, what the pangenome was used for.</span>
 
 - Building and analysing pangenome graphs
 - Placing genotype and expression data on the pangenome for mapping

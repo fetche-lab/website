@@ -7,7 +7,7 @@ nav: Our work
 
 ## What we did
 
-<span class="todo">TODO (Felix): describe the project: populations or accessions used, traits studied, main outcome.</span>
+<span class="todo">TODO (Team): describe the project: populations or accessions used, traits studied, main outcome.</span>
 
 - Combining genotype and phenotype data from public and project collections
 - Genetic mapping (GWAS/QTL) of plant traits
